@@ -1,6 +1,8 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
+using UnityEngine.SceneManagement;
+
 public class Puntuacion : MonoBehaviour
 {
     public static Puntuacion instance;
@@ -29,5 +31,9 @@ public class Puntuacion : MonoBehaviour
     public void PlataformaNuevaPisada()
     {
         plataformasPisadas++;
+        if (plataformasPisadas >= 30)
+        {
+            SceneManager.LoadScene("WinnerScene");
+        }
     }
 }

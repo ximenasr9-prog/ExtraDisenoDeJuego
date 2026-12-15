@@ -14,5 +14,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/EGameOver.unity
     guid: 686b0402b29d6204b9caf9f0e6ef8fdd
+  - enabled: 1
+    path: Assets/Scenes/WinnerScene.unity
+    guid: 17fe7e3b98b47854fbc5fef15b93af62
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
