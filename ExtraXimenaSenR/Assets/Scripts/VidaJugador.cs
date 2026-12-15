@@ -22,16 +22,19 @@ public class VidaJugador : MonoBehaviour
     public void PerderVida()
     {
         vidas--;
+        Debug.Log("Perdí una vida");
 
         if (vidas <= 0)
         {
             // Cargar escena de Game Over
             SceneManager.LoadScene("EGameOver");
+
         }
         else
         {
             // Regresar al jugador a su posición inicial
             transform.position = posicionInicial;
+            Debug.Log(posicionInicial);
         }
     }
 
